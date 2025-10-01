@@ -1,0 +1,92 @@
+[
+    {
+      "id": "BAT-1001",
+      "title": "SS Master 5000",
+      "price": 4500,
+      "description": "A premium English willow cricket bat designed for professional players with excellent balance and stroke power.",
+      "features": [
+        "English Willow Grade 2",
+        "Thick edges and curved blade",
+        "Premium Sarawak Cane Handle",
+        "Lightweight pickup",
+        "Protective toe guard"
+      ]
+    },
+    {
+      "id": "BAT-1002",
+      "title": "SG Sunny Tonny Classic",
+      "price": 5200,
+      "description": "A popular choice among international cricketers, handcrafted for powerful hitting and durability.",
+      "features": [
+        "Handcrafted from Grade 1 willow",
+        "Massive sweet spot",
+        "Traditionally shaped blade",
+        "Premium grip handle",
+        "Comes with padded bat cover"
+      ]
+    },
+    {
+      "id": "BAT-1003",
+      "title": "MRF Genius Grand Edition",
+      "price": 6000,
+      "description": "Endorsed by top cricketers, this bat offers maximum punch and balance, perfect for aggressive strokes.",
+      "features": [
+        "Grade A English Willow",
+        "Huge sweet spot for explosive shots",
+        "Semi-oval handle for control",
+        "Lightweight but powerful",
+        "Lightweight but powerful",
+        "Lightweight but powerful",
+        "Lightweight but powerful",
+        "Lightweight but powerful",
+        "Embossed MRF branding"
+      ]
+    },
+    {
+      "id": "BAT-1003",
+      "title": "MRF Genius Grand Edition",
+      "price": 6000,
+      "description": "Endorsed by top cricketers, this bat offers maximum punch and balance, perfect for aggressive strokes.",
+      "features": [
+        "Grade A English Willow",
+        "Huge sweet spot for explosive shots",
+        "Semi-oval handle for control",
+        "Lightweight but powerful",
+        "Lightweight but powerful",
+        "Lightweight but powerful",
+        "Embossed MRF branding"
+      ]
+    },
+    {
+      "id": "BAT-1003",
+      "title": "MRF Genius Grand Edition",
+      "price": 6000,
+      "description": "Endorsed by top cricketers, this bat offers maximum punch and balance, perfect for aggressive strokes.",
+      "features": [
+        "Grade A English Willow",
+        "Huge sweet spot for explosive shots",
+        "Semi-oval handle for control",
+        "Lightweight but powerful",
+        "Embossed MRF branding",
+        "Lightweight but powerful",
+        "Embossed MRF branding"
+      ]
+    },
+    {
+      "id": "BAT-1003",
+      "title": "MRF Genius Grand Edition",
+      "price": 6000,
+      "description": "Endorsed by top cricketers, this bat offers maximum punch and balance, perfect for aggressive strokes.",
+      "features": [
+        "Grade A English Willow",
+        "Huge sweet spot for explosive shots",
+        "Semi-oval handle for control",
+        "Lightweight but powerful",
+        "Embossed MRF branding",
+        "Semi-oval handle for control",
+        "Lightweight but powerful",
+        "Embossed MRF branding"
+      ]
+    }
+  ]
+  
